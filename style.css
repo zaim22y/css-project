@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+body{
+    background-color: #FAF9F6;   
+}
+
+/* = nav =*/
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 8px;    
+    background-color: #1F1D36; 
+}
+#items {
+    list-style-type: none;
+    text-decoration: none;   
+    color: #F4EBD0;
+}
+#items:hover{
+    color: #FF6B6B;
+}
+
+/*===  menu ==*/
+.Menu{
+    background-color: #1F1D36;
+    color: #F4EBD0; 
+    text-align: center;
+    padding: 20px;
+}
+
+/*  Appetizers */
+.Appetizers{
+    background-color: #FFEDD5; 
+}
+.Appetizers1 {
+   display:grid;
+}
+.Appetizers ul li a{
+    text-decoration: none;
+    color: #1F1D36; 
+}
+.Appetizers ul li a:hover{
+    color: #FF6B6B; 
+}
+.Appetizers ul li{
+    border: 2px solid #1F1D36;
+    margin: 10px;
+    padding: 10px;
+    list-style-type: none;
+    text-align: center;
+    font-size: 18px;
+}
+
+hr{
+    border: 1px dashed #1F1D36;
+}
+.Appetizers details summary p{
+    text-align: center;
+    font-size: 18px;
+    color: #1F1D36;
+}
+
+/* Main-Courses */
+.Main-Courses{
+    background-color: #FFF0F5;
+}
+.Main-Courses ul{
+    display: grid;
+}
+.Main-Courses ul li a{
+    text-decoration: none;
+    color: #1F1D36;
+}
+.Main-Courses ul li a:hover{
+    color: #FF6B6B;
+}
+.Main-Courses ul li{
+    border: 2px solid #1F1D36;
+    margin: 10px;   
+    padding: 10px;
+    list-style-type: none;  
+    text-align: center;
+    font-size: 18px;
+}   
+.Main-Courses details summary p{
+    text-align: center;
+    font-size: 18px;
+    color: #1F1D36;
+}
+
+/* Desserts */
+.Desserts{
+    background-color: #E0F7FA; 
+}
+.Desserts ul{
+    display: grid;  
+}
+.Desserts ul li a{
+    text-decoration: none;
+    color: #1F1D36;
+}
+.Desserts ul li a:hover{
+    color: #FF6B6B;
+}
+.Desserts ul li{
+    border: 2px solid #1F1D36;         
+    margin: 10px;   
+    padding: 10px;
+    list-style-type: none;
+    text-align: center;
+    font-size: 18px;
+}
+.Desserts details summary p{
+    text-align: center;
+    font-size: 18px;
+    color: #1F1D36;
+}
+
+/* CONTACT US */
+.Contact{
+    background-color: #1F1D36; 
+    color: #F4EBD0;
+    text-align: center;
+    padding: 20px;
+}
+.Contact a{
+    text-decoration: none;
+    color: #F4EBD0;
+}
+.Contact a:hover{
+    color: #FF6B6B; 
+}
